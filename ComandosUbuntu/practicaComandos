@@ -4,7 +4,7 @@ Uso de comando s Linux
 ls ../../bin
 
 2. Asumiendo que te encuentras en el directorio del usuario con el que te conectas, muestra un listado del contenido de /usr/bin con una sola línea de comando
-ls ../../tmp
+ls -l /usr/bin
 
 3. Muestra todos los archivos del directorio /etc ordenados por tamaño (de mayor a menor) junto con el resto de características, es decir, permisos, tamaño, fechas de la última modificación, etc..
  ls -Sl ../../etc
@@ -34,4 +34,4 @@ chmod 776 texto.txt
 sudo groupadd grupoexamen
 
 10. Crear un usuario “candidato” que pertenezca al “grupoexamen”, la password del usuario también será “candidato”.
-sudo adduser -m candidato groupadd grupoexamen
+ sudo adduser --ingroup grupoexamen candidato
